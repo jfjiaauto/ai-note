@@ -1,0 +1,24 @@
+# Credentials & secrets
+.env
+credentials.json
+token.json
+
+# Local database
+notes.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Claude
+.claude/
+
+# macOS
+.DS_Store
